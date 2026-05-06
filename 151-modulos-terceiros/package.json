@@ -1,0 +1,9 @@
+{
+  "name": "aula-151-modulos-terceiros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplo de dependência externa (lodash)",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

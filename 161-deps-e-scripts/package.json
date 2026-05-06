@@ -1,0 +1,12 @@
+{
+  "name": "aula-161-deps-e-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "ola": "node -e \"console.log('Script npm run ola')\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

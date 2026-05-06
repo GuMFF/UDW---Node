@@ -1,0 +1,2 @@
+Linha 1 — leitura com fs
+Linha 2 — Node.js
