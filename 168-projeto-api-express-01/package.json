@@ -1,0 +1,11 @@
+{
+  "name": "aula-168-api-express-01",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

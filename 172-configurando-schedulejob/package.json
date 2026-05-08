@@ -1,0 +1,11 @@
+{
+  "name": "aula-172-configurando-schedulejob",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node agenda.js"
+  },
+  "dependencies": {
+    "node-schedule": "^2.1.1"
+  }
+}
